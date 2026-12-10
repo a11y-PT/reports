@@ -234,3 +234,4 @@ Esta página contém uma lista sequencial dos relatórios de auditoria produzido
 - [report_230 - Museu Nacional Ferroviário](https://github.com/a11y-PT/report_230)
 - [report_231 - Tavira Verde](https://github.com/a11y-PT/report_231)
 - [report_232 - APEM - Associação Portuguesa de Educação Musical](https://github.com/a11y-PT/report_232)
+- [report_233 - EEI - Estratégias de Especialização Inteligente](https://github.com/a11y-PT/report_233)
