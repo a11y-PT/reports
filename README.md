@@ -235,3 +235,4 @@ Esta página contém uma lista sequencial dos relatórios de auditoria produzido
 - [report_231 - Tavira Verde](https://github.com/a11y-PT/report_231)
 - [report_232 - APEM - Associação Portuguesa de Educação Musical](https://github.com/a11y-PT/report_232)
 - [report_233 - EEI - Estratégias de Especialização Inteligente](https://github.com/a11y-PT/report_233)
+- [report_234 - Site Autárquico de Sobral de Monte Agraço](https://github.com/a11y-PT/report_234)
